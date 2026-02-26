@@ -30,7 +30,7 @@
         "bootstrap": ">=4.3.1",
         "jquery": "3.3.1",
         "jquery.easing": "^1.4.1",
-        "npm-check-updates": "^2.15.0"
+        "npm-check-updates": "^19.3.2"
     },
     "devDependencies": {
         "browser-sync": "^2.26.3",
